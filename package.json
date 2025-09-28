@@ -1,0 +1,22 @@
+{
+  "name": "2d-game",
+  "version": "1.0.0",
+  "description": "A simple 2D web game with TypeScript",
+  "scripts": {
+    "build": "parcel build index.html",
+    "dev": "parcel index.html",
+    "serve": "parcel index.html"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.0",
+    "typescript": "^5.2.2"
+  },
+  "keywords": [
+    "game",
+    "2d",
+    "typescript",
+    "canvas"
+  ],
+  "author": "",
+  "license": "MIT"
+}

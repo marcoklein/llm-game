@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>2D Game</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 20px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            background-color: #222;
+            font-family: Arial, sans-serif;
+            overflow: hidden;
+        }
+
+        #gameCanvas {
+            border: 2px solid #fff;
+            background-color: #000;
+            display: block;
+        }
+
+        .game-info {
+            color: #fff;
+            text-align: center;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div>
+        <div class="game-info">Use arrow keys to move the blue circle</div>
+        <canvas id="gameCanvas" width="500" height="500"></canvas>
+    </div>
+    <script type="module" src="src/main.ts"></script>
+</body>
+</html>
